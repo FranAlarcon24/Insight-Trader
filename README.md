@@ -13,6 +13,7 @@ Proyecto académico, asignatura "Ingeniería de Soluciones con IA" (ISY0101).
 - Evaluación Parcial 1: pipeline RAG de fuentes duales.
 - Evaluación Parcial 2: agente funcional.
 - Evaluación Parcial 3: **observabilidad** del agente: trazas, métricas, análisis de registros, dashboard y seguridad. Ver [`docs/observabilidad.md`](docs/observabilidad.md).
+- Evaluación Final Transversal: solución completa. Código en el notebook [`notebooks/Insight_Trader_EFT.ipynb`](notebooks/Insight_Trader_EFT.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/FranAlarcon24/Insight-Trader/blob/main/notebooks/Insight_Trader_EFT.ipynb). Informe, presentación y guía en [`entrega/EFT/`](entrega/EFT/).
 
 ## Problema organizacional
 
